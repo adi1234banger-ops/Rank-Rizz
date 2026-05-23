@@ -1,0 +1,17 @@
+export const BITS = [
+  ["Pilani", "CSE", 304],
+  ["Pilani", "MnC", 295],
+  ["Pilani", "ECE", 285],
+  ["Pilani", "EEE", 260],
+  ["Pilani", "ENI", 250],
+  ["Pilani", "Mech", 235],
+  ["Pilani", "Civil", 206],
+  ["Goa", "CSE", 274],
+  ["Goa", "MnC", 268],
+  ["Goa", "ECE", 255],
+  ["Goa", "Mech", 223],
+  ["Hyderabad", "CSE", 270],
+  ["Hyderabad", "MnC", 266],
+  ["Hyderabad", "ECE", 256],
+  ["Hyderabad", "Civil", 203],
+].map(([campus, branch, cutoff]) => ({ campus, branch, cutoff }));
